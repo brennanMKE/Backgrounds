@@ -49,3 +49,11 @@ text appears. The full guidance is in [AGENTS.md](AGENTS.md).
 
 Paths are relative to `catalog.json`. Batty identifies an image by its `full` URL, so a
 published file is never replaced in place: a changed picture gets a new file name.
+
+## License
+
+- **Images** (everything under `site/` and `raw/` that is a PNG or JPEG) are licensed under
+  [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+  Credit: "Backgrounds by Brennan Stehling, https://backgrounds.sstools.co".
+- **Everything else** (prompts, documentation, catalog and scripts) is under the MIT License in
+  [LICENSE](LICENSE).
