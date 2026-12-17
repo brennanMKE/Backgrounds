@@ -110,7 +110,12 @@ PROMPT: <rules block> <scene>" < /dev/null
 
 Without `< /dev/null` it hangs reading stdin. Codex also keeps each image under
 `~/.codex/generated_images/<session>/`. Landmarks are the most common failure: check each one
-is recognizably right, and regenerate (or sharpen the scene text) when it isn't.
+is recognizably right, and regenerate (or sharpen the scene text) when it isn't. Check that
+objects make physical sense, not only that they lack text: the first payphone held its handset
+with the mouthpiece turned away, and a "period" payphone came out as a modern steel prison
+phone. Hands holding things go wrong often; a still life is safer. Figures seen from behind
+read as goofy; show the gear instead. Keypads may carry their real digits when the scene needs
+them (a payphone, a blue box), allowed by name in the scene text.
 
 ## Output
 
