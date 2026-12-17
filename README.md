@@ -19,6 +19,8 @@ load.
 Backgrounds/
 ├── AGENTS.md          # how images are designed, generated, processed and published
 ├── prompts/           # one file per set: its palette, rules block and eight prompts
+├── raw/               # the generator's original images, before upscaling
+├── tools/             # check-backgrounds.py (catalog checker), build-index.py (gallery page)
 └── site/              # the web root deployed to backgrounds.sstools.co
     ├── catalog.json   # the catalog Batty reads
     ├── index.html     # a gallery page built from the catalog

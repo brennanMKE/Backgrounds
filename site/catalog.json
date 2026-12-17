@@ -1,0 +1,184 @@
+{
+  "sets": [
+    {
+      "name": "Fall Colors",
+      "images": [
+        {
+          "title": "River Bend at Dusk",
+          "thumbnail": "fall-colors/01-river-bend-dusk-thumb.png",
+          "full": "fall-colors/01-river-bend-dusk.png"
+        },
+        {
+          "title": "Gravel Road Through Maples",
+          "thumbnail": "fall-colors/02-gravel-road-maples-thumb.png",
+          "full": "fall-colors/02-gravel-road-maples.png"
+        },
+        {
+          "title": "Lake Mist Before Dawn",
+          "thumbnail": "fall-colors/03-lake-mist-dawn-thumb.png",
+          "full": "fall-colors/03-lake-mist-dawn.png"
+        },
+        {
+          "title": "Red Barn on the Hillside",
+          "thumbnail": "fall-colors/04-red-barn-hillside-thumb.png",
+          "full": "fall-colors/04-red-barn-hillside.png"
+        },
+        {
+          "title": "Maple Branch",
+          "thumbnail": "fall-colors/05-single-maple-closeup-thumb.png",
+          "full": "fall-colors/05-single-maple-closeup.png"
+        },
+        {
+          "title": "River Valley Bluffs",
+          "thumbnail": "fall-colors/06-bluffs-river-valley-thumb.png",
+          "full": "fall-colors/06-bluffs-river-valley.png"
+        },
+        {
+          "title": "Moonlit Oak",
+          "thumbnail": "fall-colors/07-moonlit-oak-field-thumb.png",
+          "full": "fall-colors/07-moonlit-oak-field.png"
+        },
+        {
+          "title": "Leaves on Dark Water",
+          "thumbnail": "fall-colors/08-leaves-on-dark-water-thumb.png",
+          "full": "fall-colors/08-leaves-on-dark-water.png"
+        }
+      ]
+    },
+    {
+      "name": "Wisconsin",
+      "images": [
+        {
+          "title": "Milwaukee Art Museum",
+          "thumbnail": "wisconsin/01-milwaukee-art-museum-thumb.png",
+          "full": "wisconsin/01-milwaukee-art-museum.png"
+        },
+        {
+          "title": "Capitol Across Lake Monona",
+          "thumbnail": "wisconsin/02-capitol-lake-monona-thumb.png",
+          "full": "wisconsin/02-capitol-lake-monona.png"
+        },
+        {
+          "title": "Cana Island Lighthouse",
+          "thumbnail": "wisconsin/03-cana-island-lighthouse-thumb.png",
+          "full": "wisconsin/03-cana-island-lighthouse.png"
+        },
+        {
+          "title": "Apostle Islands Sea Caves",
+          "thumbnail": "wisconsin/04-apostle-islands-sea-caves-thumb.png",
+          "full": "wisconsin/04-apostle-islands-sea-caves.png"
+        },
+        {
+          "title": "Stand Rock, Wisconsin Dells",
+          "thumbnail": "wisconsin/05-stand-rock-dells-thumb.png",
+          "full": "wisconsin/05-stand-rock-dells.png"
+        },
+        {
+          "title": "Devil's Lake Bluffs",
+          "thumbnail": "wisconsin/06-devils-lake-bluffs-thumb.png",
+          "full": "wisconsin/06-devils-lake-bluffs.png"
+        },
+        {
+          "title": "Holy Hill in Fog",
+          "thumbnail": "wisconsin/07-holy-hill-fog-thumb.png",
+          "full": "wisconsin/07-holy-hill-fog.png"
+        },
+        {
+          "title": "Driftless Dairy Farm",
+          "thumbnail": "wisconsin/08-driftless-dairy-farm-thumb.png",
+          "full": "wisconsin/08-driftless-dairy-farm.png"
+        }
+      ]
+    },
+    {
+      "name": "California",
+      "images": [
+        {
+          "title": "Yosemite from Tunnel View",
+          "thumbnail": "california/01-yosemite-tunnel-view-thumb.png",
+          "full": "california/01-yosemite-tunnel-view.png"
+        },
+        {
+          "title": "Bixby Bridge, Big Sur",
+          "thumbnail": "california/02-bixby-bridge-big-sur-thumb.png",
+          "full": "california/02-bixby-bridge-big-sur.png"
+        },
+        {
+          "title": "Mono Lake Tufa",
+          "thumbnail": "california/03-mono-lake-tufa-thumb.png",
+          "full": "california/03-mono-lake-tufa.png"
+        },
+        {
+          "title": "Joshua Tree at Dusk",
+          "thumbnail": "california/04-joshua-tree-dusk-thumb.png",
+          "full": "california/04-joshua-tree-dusk.png"
+        },
+        {
+          "title": "Death Valley Dunes",
+          "thumbnail": "california/05-death-valley-dunes-thumb.png",
+          "full": "california/05-death-valley-dunes.png"
+        },
+        {
+          "title": "Emerald Bay, Lake Tahoe",
+          "thumbnail": "california/06-emerald-bay-tahoe-thumb.png",
+          "full": "california/06-emerald-bay-tahoe.png"
+        },
+        {
+          "title": "Redwoods in Fog",
+          "thumbnail": "california/07-redwoods-fog-thumb.png",
+          "full": "california/07-redwoods-fog.png"
+        },
+        {
+          "title": "Griffith Observatory",
+          "thumbnail": "california/08-griffith-observatory-la-thumb.png",
+          "full": "california/08-griffith-observatory-la.png"
+        }
+      ]
+    },
+    {
+      "name": "Hacker Culture",
+      "images": [
+        {
+          "title": "Hardware Hacking Bench",
+          "thumbnail": "hacker-culture/01-hardware-bench-thumb.png",
+          "full": "hacker-culture/01-hardware-bench.png"
+        },
+        {
+          "title": "Hackerspace at Night",
+          "thumbnail": "hacker-culture/02-hackerspace-night-thumb.png",
+          "full": "hacker-culture/02-hackerspace-night.png"
+        },
+        {
+          "title": "Capture the Flag",
+          "thumbnail": "hacker-culture/03-conference-hall-thumb.png",
+          "full": "hacker-culture/03-conference-hall.png"
+        },
+        {
+          "title": "LAN Party",
+          "thumbnail": "hacker-culture/04-lan-party-thumb.png",
+          "full": "hacker-culture/04-lan-party.png"
+        },
+        {
+          "title": "Bedroom Terminal, 3 a.m.",
+          "thumbnail": "hacker-culture/05-bedroom-terminal-thumb.png",
+          "full": "hacker-culture/05-bedroom-terminal.png"
+        },
+        {
+          "title": "BBS and Modem",
+          "thumbnail": "hacker-culture/06-bbs-modem-thumb.png",
+          "full": "hacker-culture/06-bbs-modem.png"
+        },
+        {
+          "title": "Minicomputer Lab",
+          "thumbnail": "hacker-culture/07-minicomputer-lab-thumb.png",
+          "full": "hacker-culture/07-minicomputer-lab.png"
+        },
+        {
+          "title": "Phone Phreak's Payphone",
+          "thumbnail": "hacker-culture/08-phone-phreak-payphone-thumb.png",
+          "full": "hacker-culture/08-phone-phreak-payphone.png"
+        }
+      ]
+    }
+  ]
+}

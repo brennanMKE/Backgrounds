@@ -14,7 +14,11 @@ written so far and is worth reading before writing a new set).
   and eight prompts, each with the exact output path.
 - `site/`: the web root. `site/catalog.json`, `site/index.html`, and `site/<set-slug>/` with
   `NN-<name>.png` and `NN-<name>-thumb.png`.
-- Images are tracked with Git LFS (`*.png`, `*.jpg`, `*.jpeg` under `site/`). Check
+- `raw/<set-slug>/NN-<name>.png`: the generator's original output (about 1586 × 992), kept so
+  an image can be upscaled again. `raw/_rejected/` holds failed attempts and is git-ignored.
+- `tools/check-backgrounds.py` validates the catalog against `site/`;
+  `tools/build-index.py` rebuilds `site/index.html` from the catalog.
+- Images are tracked with Git LFS (`*.png`, `*.jpg`, `*.jpeg` under `site/`, `*.png` under `raw/`). Check
   `git lfs ls-files` lists them before deploying.
 
 ## Sets
@@ -92,6 +96,22 @@ theme has to change, and change it in a way that still serves rule 1 and rule 3.
 Write a set's block into its prompt file, under the set's heading, with a short paragraph on
 why it differs from the base block.
 
+## Generating with Codex
+
+One `codex exec` per image works, four in parallel, about 40 s each:
+
+```
+codex exec --skip-git-repo-check -C <scratch-dir> -s workspace-write -o <scratch-dir>/last.txt \
+  "Use your built-in image generation tool to generate exactly ONE image from the prompt below. \
+Request the largest landscape size available, as close to 16:10 as possible. Do not write code. \
+After the image is generated, copy the generated PNG file to ./out.png in the current directory. \
+PROMPT: <rules block> <scene>" < /dev/null
+```
+
+Without `< /dev/null` it hangs reading stdin. Codex also keeps each image under
+`~/.codex/generated_images/<session>/`. Landmarks are the most common failure: check each one
+is recognizably right, and regenerate (or sharpen the scene text) when it isn't.
+
 ## Output
 
 - **Exactly 3840 × 2400 pixels.** Generators usually can't produce that directly (Codex's
@@ -102,7 +122,8 @@ why it differs from the base block.
      https://github.com/xinntao/Real-ESRGAN/releases/tag/v0.2.5.0):
      `realesrgan-ncnn-vulkan -i in.png -o up.png -n realesrgan-x4plus -m <unzipped>/models`.
      It needs Metal, which Codex's macOS sandbox blocks, so run this step on the host, outside
-     Codex.
+     Codex. It's installed at `~/.local/opt/realesrgan/` (models in `models/`), with
+     `realesrgan-ncnn-vulkan` on the PATH via `~/.local/bin`; about 40 s per image on an M4.
   3. If the source isn't close to 16:10, crop it to 16:10 first; never stretch.
   4. `sips -z 2400 3840 up.png --out NN-name.png`, then confirm with
      `sips -g pixelWidth -g pixelHeight NN-name.png`.
@@ -126,8 +147,8 @@ why it differs from the base block.
 - **Never replace the bytes behind a published path.** Batty knows a downloaded image by its
   `full` URL; a changed picture gets a new file name.
 - Every file the catalog names must exist, and every image under `site/` must be in the
-  catalog. Validate both before deploying (Batty's `tools/check-backgrounds.py` is the model;
-  port a checker here once there's a first set).
+  catalog. Before deploying, `python3 -I tools/check-backgrounds.py site/catalog.json` must
+  print `OK`, and `python3 -I tools/build-index.py` rebuilds the gallery page.
 
 ## Deploying
 
