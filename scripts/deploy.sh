@@ -14,7 +14,10 @@ python3 -I tools/build-index.py --check
 # LFS pointers instead of images would deploy as tiny text files.
 if git lfs ls-files | grep -q ' - '; then echo "LFS files not checked out; run git lfs pull" >&2; exit 1; fi
 
-rsync -rlt --delete --chmod=D755,F644 --exclude '.DS_Store' ${1:+$1} site/ "$HOST:$DOCROOT/"
+# macOS's bundled rsync has no --chmod, so set modes locally and preserve them with -p.
+find site -type d -exec chmod 755 {} +
+find site -type f -exec chmod 644 {} +
+rsync -rltpv --delete --exclude '.DS_Store' ${1:+$1} site/ "$HOST:$DOCROOT/"
 [[ "${1:-}" == "--dry-run" ]] && exit 0
 
 code=$(curl -s -o /dev/null -w '%{http_code} %{content_type}' "$URL/catalog.json")
