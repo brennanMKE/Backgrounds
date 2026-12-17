@@ -23,9 +23,12 @@ lit by screens, LEDs and neon. People appear at most as hands. 01 is unchanged f
 version; 02-08 are new scenes with new file names. The payphone's first attempt held the
 handset with its mouthpiece facing away from the blue box and had blank buttons; its prompt now
 describes a period-accurate three-slot payphone in a booth, with the handset hanging off the
-hook and the blue box on the shelf (no hands, which kept breaking the handset's geometry), and
+hook in profile (cups facing the phone, spelled out because candidates came out with
+knob-like, mismatched ends) and the blue box on the shelf (no hands, which kept breaking the handset's geometry), and
 allows the standard digits on the payphone keypad and the 1-9, 0, KP and ST labels on the blue
-box's buttons, and no other text.
+box's buttons, and no other text. The kept image got its handset right but its blue box
+skipped the 4 5 6 row; a Codex edit of that image (`codex exec -i in.png`, asking to change
+only the box) fixed the labels without touching the rest.
 
 ## Why this set has its own block
 
@@ -118,8 +121,14 @@ Add this block to every prompt in this set, in place of the base block:
    grid in the middle; a coin-return door at the bottom; a hook-switch cradle on the left side.
    Exception to the rules above: the keypad buttons carry the standard digits 1 2 3 / 4 5 6 /
    7 8 9 / * 0 # in correct order, and the blue box's buttons carry their labels as described
-   below; no other text anywhere, no logos, no instruction card text. The heavy black handset
-   hangs off the hook on its armoured steel cord, at rest, swinging slightly. On the small metal
+   below; no other text anywhere, no logos, no instruction card text. The handset is a real,
+   functional payphone handset of that era, hanging on the hook-switch cradle on the left side
+   of the phone and seen clearly in profile: a long, heavy, gently curved black handle with a
+   wide, round earpiece cup at the top and a round mouthpiece cup at the bottom; both cups
+   face the same way, toward the phone body, each angled inward about 30 degrees from the
+   handle, the earpiece slightly larger and flatter, the mouthpiece with its perforated face.
+   The armoured steel cord leaves the bottom end of the handset and loops down into the lower
+   side of the phone housing. On the small metal
    shelf below the phone sits a handmade blue box: a rough painted-blue metal project box with a
    grid of twelve push buttons, hand-labelled like the real ones (1 to 9, 0, KP and ST) on small
    strips of embossed label tape. Lit by a single green-tinted fluorescent tube in the booth's
