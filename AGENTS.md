@@ -157,8 +157,9 @@ them (a payphone, a blue box), allowed by name in the scene text.
 
 ## Deploying
 
-The user deploys `site/` to backgrounds.sstools.co themselves. Don't deploy, push or set up
-hosting unless asked. After a deploy, `catalog.json` should return 200 with
+`site/` is served from photon (`/var/www/vhosts/backgrounds.sstools.co`, Apache, set up by
+the AWS project through Dumont). `scripts/deploy.sh` runs the checks, rsyncs `site/` there and
+verifies `catalog.json`; `--dry-run` shows what would change. Deploy only when asked. After a deploy, `catalog.json` should return 200 with
 `Content-Type: application/json`, and files must be world-readable (mode 644).
 
 ## Conventions
